@@ -6,7 +6,7 @@
   // The chosen order stays in this browser. Storage may be off (a private
   // window), and then the list simply starts by number (the box address).
   // The open source project of this page, linked from the sign-in page.
-  const REPOSITORY = "https://github.com/Tozapid/inventory-serverless-aws";
+  const REPOSITORY = "https://github.com/Tozapid/terraform-aws-inventory-serverless";
   const SORT_KEY = "inventory-sort";
   const SORTS = ["number", "name", "updated", "created"];
   const state = {
