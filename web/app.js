@@ -1761,15 +1761,18 @@
           draw();
         },
       }, label)));
-      body.replaceChildren();
-      if (current === "language") languageSection(body);
-      else if (current === "version") versionSection(body);
-      else if (current === "users") usersSection(body);
-      else if (current === "labels") labelsSection(body);
-      else if (current === "trash") trashSection(body);
-      else if (current === "recognition") recognitionSection(body, wrap);
-      else if (current === "totp") totpSection(body);
-      else passwordSection(body, wrap);
+      // A pane of its own for each draw: a section still loading when the tab
+      // is pressed again or changed fills its old pane, which is off the page.
+      const pane = el("div", { class: "settings-pane" });
+      body.replaceChildren(pane);
+      if (current === "language") languageSection(pane);
+      else if (current === "version") versionSection(pane);
+      else if (current === "users") usersSection(pane);
+      else if (current === "labels") labelsSection(pane);
+      else if (current === "trash") trashSection(pane);
+      else if (current === "recognition") recognitionSection(pane, wrap);
+      else if (current === "totp") totpSection(pane);
+      else passwordSection(pane, wrap);
     }
     document.querySelector(".dialog-wrap")?.remove();
     document.body.append(wrap);
