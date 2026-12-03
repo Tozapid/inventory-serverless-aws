@@ -91,7 +91,7 @@ The root of this repository is the module. It makes no providers: the caller pas
 
 ```hcl
 module "inventory" {
-  source = "git::https://github.com/Tozapid/inventory-serverless-aws.git?ref=v1.10.0"
+  source = "git::https://github.com/Tozapid/inventory-serverless-aws.git?ref=v1.10.1"
 
   providers = {
     aws        = aws
