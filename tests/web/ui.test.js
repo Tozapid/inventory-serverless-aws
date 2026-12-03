@@ -250,10 +250,10 @@ function fakeApi() {
       case "GET /version":
         return [200, {
           version: "v1.3.0",
-          repository: "Tozapid/inventory-serverless-aws",
-          url: "https://github.com/Tozapid/inventory-serverless-aws/releases",
+          repository: "Tozapid/terraform-aws-inventory-serverless",
+          url: "https://github.com/Tozapid/terraform-aws-inventory-serverless/releases",
           latest: "v1.4.0",
-          newer: [{ version: "v1.4.0", title: "v1.4.0 — 2026-10-12", date: "2026-10-12", url: "https://github.com/Tozapid/inventory-serverless-aws/releases/tag/v1.4.0", notes: "Added\n• Settings → Version" }],
+          newer: [{ version: "v1.4.0", title: "v1.4.0 — 2026-10-12", date: "2026-10-12", url: "https://github.com/Tozapid/terraform-aws-inventory-serverless/releases/tag/v1.4.0", notes: "Added\n• Settings → Version" }],
           checked_at: "2026-10-12T12:00:00Z",
           error: null,
         }];
@@ -736,8 +736,8 @@ test("the version tab shows the releases that came after this version", async (t
   const { page } = wiki;
   await openSettings(page, "Version");
   await page.waitForSelector(".releases li");
-  assert.equal(await text(page, ".version-facts"), "Versionv1.3.0RepositoryTozapid/inventory-serverless-aws");
-  assert.equal(await page.$eval(".version-facts a", (a) => a.href), "https://github.com/Tozapid/inventory-serverless-aws/releases/tag/v1.3.0");
+  assert.equal(await text(page, ".version-facts"), "Versionv1.3.0RepositoryTozapid/terraform-aws-inventory-serverless");
+  assert.equal(await page.$eval(".version-facts a", (a) => a.href), "https://github.com/Tozapid/terraform-aws-inventory-serverless/releases/tag/v1.3.0");
   assert.equal(await text(page, ".totp-status"), "newer out Released since this version: 1");
   assert.equal(await text(page, ".releases li strong"), "v1.4.0 — 2026-10-12");
   assert.equal(await page.$eval(".release-notes", (node) => node.textContent), "Added\n• Settings → Version");
