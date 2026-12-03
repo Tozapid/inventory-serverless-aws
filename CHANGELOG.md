@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.10.1
+
+### Fixed
+
+- The release of a version is the tag `v1.10.1`, as the entry of this changelog writes it; the latest releases before it went out as tags without the `v`, such as `1.10.0`, and stay so.
+
+### Changed
+
+- The page tests in `tests/web` take `jsdom` 31 and `puppeteer-core` 25.19 (Dependabot, #26). Only the tests use them, never the site.
+
 ## v1.10.0
 
 ### Changed
