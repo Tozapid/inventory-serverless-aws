@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.10.3
+
+### Fixed
+
+- Settings showed a tab twice when it was pressed while it was still loading, such as Recognition, the first tab of the demo: the first load came in after the second had cleared the tab and was added under it, with a second recognition log. Each draw of a tab now fills a pane of its own, and a load that comes in late fills a pane that is no longer on the page.
+
 ## v1.10.2
 
 ### Changed

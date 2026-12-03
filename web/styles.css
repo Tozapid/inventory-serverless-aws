@@ -296,7 +296,9 @@ dialog.modal::backdrop { background: var(--overlay); }
 /* Settings */
 
 .settings-body { display: grid; gap: 12px; }
-.settings-body > p { margin: 0; }
+.settings-body > p, .settings-pane > p { margin: 0; }
+/* The pane of the tab shown: its children are laid out as children of the body. */
+.settings-pane { display: contents; }
 .settings-body .lang-select { justify-self: start; min-width: 200px; font-size: 14px; padding: 7px 10px; }
 
 fieldset.languages { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
